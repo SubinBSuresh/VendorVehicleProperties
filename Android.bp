@@ -1,0 +1,26 @@
+aidl_interface {
+name: "dutch.vehicle.property",
+srcs: ["dutch/hardware/automotive/vehicle/VehicleProperty.aidl"],
+imports: ["android.hardware.automotive.vehicle.property-V1"],
+vendor: true,
+    frozen: false,
+    stability: "vintf",
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            sdk_version: "module_current",
+            min_sdk_version: "31",
+            apex_available: [
+                "//apex_available:platform",
+                "com.android.car.framework",
+            ],
+        },
+        rust: {
+            enabled: true,
+        },
+    },
+
+
+}
